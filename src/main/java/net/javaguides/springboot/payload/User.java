@@ -9,6 +9,16 @@ public class User {
 
     private String lastName;
 
+    private String ipAddress;
+
+    public String getIpAddress() {
+        return ipAddress;
+    }
+
+    public void setIpAddress(String ipAddress) {
+        this.ipAddress = ipAddress;
+    }
+
     public int getId() {
         return id;
     }
@@ -39,6 +49,7 @@ public class User {
                 "id=" + id +
                 ", firstName='" + firstName + '\'' +
                 ", lastName='" + lastName + '\'' +
+                ", ipAddress='" + ipAddress + '\'' +
                 '}';
     }
 }

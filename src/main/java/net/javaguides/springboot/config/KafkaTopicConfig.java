@@ -9,13 +9,13 @@ import org.springframework.kafka.config.TopicBuilder;
 public class KafkaTopicConfig {
     @Bean
     public NewTopic javaguidesTopic(){
-        return TopicBuilder.name("javaguides")
+        return TopicBuilder.name("javatechie")
                 .build();
     }
-
-    @Bean
-    public NewTopic jsonjavaguidesTopic(){
-        return TopicBuilder.name("jsonjavaguides")
-                .build();
-    }
+//
+//    @Bean
+//    public NewTopic jsonjavaguidesTopic(){
+//        return TopicBuilder.name("jsonjavaguides")
+//                .build();
+//    }
 }

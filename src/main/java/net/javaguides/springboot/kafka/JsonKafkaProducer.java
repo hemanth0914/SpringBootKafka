@@ -24,7 +24,7 @@ public class JsonKafkaProducer {
         LOGGER.info(String.format("Message sent to the broker %s", data.toString()));
         Message<User> message = MessageBuilder
                 .withPayload(data)
-                        .setHeader(KafkaHeaders.TOPIC, "jsonjavaguides")
+                        .setHeader(KafkaHeaders.TOPIC, "javatechie")
                                 .build();
         kafkaTemplate.send(message);
     }
